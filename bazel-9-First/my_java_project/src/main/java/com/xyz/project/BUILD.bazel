@@ -1,0 +1,13 @@
+load("@rules_java//java:defs.bzl", "java_binary", "java_library")
+
+java_library(
+    name = "app_lib",
+    srcs = ["App.java"],
+    visibility = ["//src/test/java/com/xyz/project:__pkg__"],
+)
+
+java_binary(
+    name = "app",
+    main_class = "com.xyz.project.App",
+    runtime_deps = [":app_lib"],
+)

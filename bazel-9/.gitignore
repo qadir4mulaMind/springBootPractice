@@ -1,0 +1,5 @@
+# Bazel-generated output symlinks.
+/bazel-bin
+/bazel-out
+/bazel-testlogs
+/bazel-bazel-9

@@ -1,0 +1,11 @@
+load("@rules_java//java:defs.bzl", "java_test")
+
+java_test(
+    name = "app_test",
+    srcs = ["AppTest.java"],
+    test_class = "com.algocamp.project.AppTest",
+    deps = [
+        "@maven//:junit_junit",
+        "//src/main/java/com/algocamp/project:app_lib",
+    ],
+)
