@@ -1,0 +1,3 @@
+{
+"servers":{"reclazz":{"type":"stdio","command":"/Users/abdulqadir/.reclazz/mcp/1.11.0-b7b191c6323b/reclazz-mcp","args":["--project-dir","/Users/abdulqadir/Desktop/workSpace/practice/springboot"]}}
+}
